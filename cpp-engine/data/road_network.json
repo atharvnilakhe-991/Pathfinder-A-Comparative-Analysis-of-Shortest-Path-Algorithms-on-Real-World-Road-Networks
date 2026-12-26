@@ -1,0 +1,893 @@
+{
+  "name": "OpenStreetMap Road Network (Pune IT Corridor & Multi-City Testbed)",
+  "region": "Pune Metropolitan Region",
+  "dataSource": "OpenStreetMap",
+  "totalNodes": 69,
+  "totalEdges": 156,
+  "nodes": [
+    {
+      "id": 1001,
+      "latitude": 18.5314,
+      "longitude": 73.8446,
+      "name": "Shivajinagar Station"
+    },
+    {
+      "id": 1002,
+      "latitude": 18.5302,
+      "longitude": 73.848,
+      "name": "Sancheti Chowk"
+    },
+    {
+      "id": 1003,
+      "latitude": 18.536,
+      "longitude": 73.8415,
+      "name": "Agricultural College"
+    },
+    {
+      "id": 1004,
+      "latitude": 18.5412,
+      "longitude": 73.834,
+      "name": "Range Hills Road"
+    },
+    {
+      "id": 1005,
+      "latitude": 18.528,
+      "longitude": 73.837,
+      "name": "FC Road Junction"
+    },
+    {
+      "id": 1006,
+      "latitude": 18.5345,
+      "longitude": 73.829,
+      "name": "Senapati Bapat Road"
+    },
+    {
+      "id": 1010,
+      "latitude": 18.5528,
+      "longitude": 73.8252,
+      "name": "Pune University Circle"
+    },
+    {
+      "id": 1011,
+      "latitude": 18.558,
+      "longitude": 73.818,
+      "name": "Anand Park / Aundh Road"
+    },
+    {
+      "id": 1012,
+      "latitude": 18.5625,
+      "longitude": 73.808,
+      "name": "Bremen Chowk (Aundh)"
+    },
+    {
+      "id": 1013,
+      "latitude": 18.567,
+      "longitude": 73.801,
+      "name": "Parihar Chowk (Aundh)"
+    },
+    {
+      "id": 1014,
+      "latitude": 18.572,
+      "longitude": 73.792,
+      "name": "Medipoint Hospital Chowk"
+    },
+    {
+      "id": 1015,
+      "latitude": 18.56,
+      "longitude": 73.8015,
+      "name": "ITI Road Junction"
+    },
+    {
+      "id": 1020,
+      "latitude": 18.544,
+      "longitude": 73.807,
+      "name": "Pashan Circle"
+    },
+    {
+      "id": 1021,
+      "latitude": 18.549,
+      "longitude": 73.792,
+      "name": "Pashan Lake Road"
+    },
+    {
+      "id": 1022,
+      "latitude": 18.5555,
+      "longitude": 73.784,
+      "name": "Baner-Pashan Link Road"
+    },
+    {
+      "id": 1023,
+      "latitude": 18.559,
+      "longitude": 73.787,
+      "name": "Baner Road Junction"
+    },
+    {
+      "id": 1024,
+      "latitude": 18.565,
+      "longitude": 73.776,
+      "name": "Balewadi Phata"
+    },
+    {
+      "id": 1025,
+      "latitude": 18.571,
+      "longitude": 73.768,
+      "name": "Balewadi High Street"
+    },
+    {
+      "id": 1030,
+      "latitude": 18.579,
+      "longitude": 73.764,
+      "name": "Balewadi Stadium Bypass"
+    },
+    {
+      "id": 1031,
+      "latitude": 18.585,
+      "longitude": 73.758,
+      "name": "Wakad Bridge (NH48)"
+    },
+    {
+      "id": 1032,
+      "latitude": 18.592,
+      "longitude": 73.751,
+      "name": "Bhumkar Chowk"
+    },
+    {
+      "id": 1033,
+      "latitude": 18.598,
+      "longitude": 73.743,
+      "name": "Dange Chowk Road"
+    },
+    {
+      "id": 1034,
+      "latitude": 18.589,
+      "longitude": 73.762,
+      "name": "Wakad Datta Mandir"
+    },
+    {
+      "id": 1040,
+      "latitude": 18.5913,
+      "longitude": 73.7389,
+      "name": "Hinjawadi Phase 1 (Infosys / Wipro Circle)"
+    },
+    {
+      "id": 1041,
+      "latitude": 18.596,
+      "longitude": 73.732,
+      "name": "Shivaji Chowk Hinjawadi"
+    },
+    {
+      "id": 1042,
+      "latitude": 18.601,
+      "longitude": 73.722,
+      "name": "Hinjawadi Phase 2"
+    },
+    {
+      "id": 1043,
+      "latitude": 18.608,
+      "longitude": 73.712,
+      "name": "Hinjawadi Phase 3 (Megapolis)"
+    },
+    {
+      "id": 1044,
+      "latitude": 18.584,
+      "longitude": 73.733,
+      "name": "Hinjawadi Marunji Link"
+    },
+    {
+      "id": 1045,
+      "latitude": 18.581,
+      "longitude": 73.746,
+      "name": "Wakad Hinjawadi Flyover"
+    },
+    {
+      "id": 1050,
+      "latitude": 18.545,
+      "longitude": 73.832,
+      "name": "Khadki Underpass"
+    },
+    {
+      "id": 1051,
+      "latitude": 18.563,
+      "longitude": 73.833,
+      "name": "Bopodi Junction"
+    },
+    {
+      "id": 1052,
+      "latitude": 18.575,
+      "longitude": 73.821,
+      "name": "Sangvi Phata"
+    },
+    {
+      "id": 1053,
+      "latitude": 18.584,
+      "longitude": 73.805,
+      "name": "Pimple Nilakh"
+    },
+    {
+      "id": 1054,
+      "latitude": 18.595,
+      "longitude": 73.785,
+      "name": "Pimple Saudagar"
+    },
+    {
+      "id": 1055,
+      "latitude": 18.602,
+      "longitude": 73.771,
+      "name": "Kalewadi Phata"
+    },
+    {
+      "id": 1056,
+      "latitude": 18.605,
+      "longitude": 73.755,
+      "name": "Tathawade Chowk"
+    },
+    {
+      "id": 1060,
+      "latitude": 18.538,
+      "longitude": 73.815,
+      "name": "Pune West Junction 1"
+    },
+    {
+      "id": 1061,
+      "latitude": 18.542,
+      "longitude": 73.801,
+      "name": "Pune West Junction 2"
+    },
+    {
+      "id": 1062,
+      "latitude": 18.548,
+      "longitude": 73.779,
+      "name": "Pune West Junction 3"
+    },
+    {
+      "id": 1063,
+      "latitude": 18.552,
+      "longitude": 73.768,
+      "name": "Pune West Junction 4"
+    },
+    {
+      "id": 1064,
+      "latitude": 18.562,
+      "longitude": 73.755,
+      "name": "Pune West Junction 5"
+    },
+    {
+      "id": 1065,
+      "latitude": 18.57,
+      "longitude": 73.745,
+      "name": "Pune West Junction 6"
+    },
+    {
+      "id": 1066,
+      "latitude": 18.578,
+      "longitude": 73.735,
+      "name": "Pune West Junction 7"
+    },
+    {
+      "id": 1067,
+      "latitude": 18.585,
+      "longitude": 73.725,
+      "name": "Pune West Junction 8"
+    },
+    {
+      "id": 2001,
+      "latitude": 37.7955,
+      "longitude": -122.3937,
+      "name": "SF Ferry Building"
+    },
+    {
+      "id": 2002,
+      "latitude": 37.7915,
+      "longitude": -122.3995,
+      "name": "Market & 1st"
+    },
+    {
+      "id": 2003,
+      "latitude": 37.7858,
+      "longitude": -122.4065,
+      "name": "Powell St Station"
+    },
+    {
+      "id": 2004,
+      "latitude": 37.7785,
+      "longitude": -122.4148,
+      "name": "Civic Center"
+    },
+    {
+      "id": 2005,
+      "latitude": 37.77,
+      "longitude": -122.4265,
+      "name": "Mission & Duboce"
+    },
+    {
+      "id": 2006,
+      "latitude": 37.7625,
+      "longitude": -122.435,
+      "name": "Castro Station"
+    },
+    {
+      "id": 2007,
+      "latitude": 37.7544,
+      "longitude": -122.4477,
+      "name": "Twin Peaks Summit"
+    },
+    {
+      "id": 2008,
+      "latitude": 37.781,
+      "longitude": -122.431,
+      "name": "Lower Haight"
+    },
+    {
+      "id": 2009,
+      "latitude": 37.769,
+      "longitude": -122.446,
+      "name": "Buena Vista"
+    },
+    {
+      "id": 3001,
+      "latitude": 51.5081,
+      "longitude": -0.0759,
+      "name": "Tower of London"
+    },
+    {
+      "id": 3002,
+      "latitude": 51.5115,
+      "longitude": -0.0885,
+      "name": "Bank"
+    },
+    {
+      "id": 3003,
+      "latitude": 51.5138,
+      "longitude": -0.0984,
+      "name": "St Pauls"
+    },
+    {
+      "id": 3004,
+      "latitude": 51.5145,
+      "longitude": -0.118,
+      "name": "Aldwych / Covent Garden"
+    },
+    {
+      "id": 3005,
+      "latitude": 51.508,
+      "longitude": -0.128,
+      "name": "Trafalgar Square"
+    },
+    {
+      "id": 3006,
+      "latitude": 51.503,
+      "longitude": -0.141,
+      "name": "Buckingham Palace"
+    },
+    {
+      "id": 3007,
+      "latitude": 51.5033,
+      "longitude": -0.1517,
+      "name": "Hyde Park Corner"
+    },
+    {
+      "id": 3008,
+      "latitude": 51.511,
+      "longitude": -0.134,
+      "name": "Piccadilly Circus"
+    },
+    {
+      "id": 4001,
+      "latitude": 40.7033,
+      "longitude": -74.017,
+      "name": "Battery Park"
+    },
+    {
+      "id": 4002,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "name": "City Hall"
+    },
+    {
+      "id": 4003,
+      "latitude": 40.7223,
+      "longitude": -73.998,
+      "name": "SoHo / Broadway"
+    },
+    {
+      "id": 4004,
+      "latitude": 40.7358,
+      "longitude": -73.9911,
+      "name": "Union Square"
+    },
+    {
+      "id": 4005,
+      "latitude": 40.7484,
+      "longitude": -73.9857,
+      "name": "Empire State Building"
+    },
+    {
+      "id": 4006,
+      "latitude": 40.758,
+      "longitude": -73.9855,
+      "name": "Times Square"
+    },
+    {
+      "id": 4007,
+      "latitude": 40.7663,
+      "longitude": -73.9772,
+      "name": "Central Park South"
+    },
+    {
+      "id": 4008,
+      "latitude": 40.741,
+      "longitude": -74.0048,
+      "name": "Chelsea / High Line"
+    }
+  ],
+  "edges": [
+    {
+      "source": 1001,
+      "destination": 1002,
+      "weight": 0.451,
+      "bidirectional": true
+    },
+    {
+      "source": 1001,
+      "destination": 1003,
+      "weight": 0.716,
+      "bidirectional": true
+    },
+    {
+      "source": 1001,
+      "destination": 1005,
+      "weight": 1.045,
+      "bidirectional": true
+    },
+    {
+      "source": 1002,
+      "destination": 1003,
+      "weight": 1.11,
+      "bidirectional": true
+    },
+    {
+      "source": 1003,
+      "destination": 1004,
+      "weight": 1.156,
+      "bidirectional": true
+    },
+    {
+      "source": 1004,
+      "destination": 1010,
+      "weight": 1.875,
+      "bidirectional": true
+    },
+    {
+      "source": 1003,
+      "destination": 1006,
+      "weight": 1.567,
+      "bidirectional": true
+    },
+    {
+      "source": 1005,
+      "destination": 1006,
+      "weight": 1.311,
+      "bidirectional": true
+    },
+    {
+      "source": 1006,
+      "destination": 1010,
+      "weight": 2.447,
+      "bidirectional": true
+    },
+    {
+      "source": 1010,
+      "destination": 1011,
+      "weight": 1.126,
+      "bidirectional": true
+    },
+    {
+      "source": 1011,
+      "destination": 1012,
+      "weight": 1.377,
+      "bidirectional": true
+    },
+    {
+      "source": 1012,
+      "destination": 1013,
+      "weight": 1.052,
+      "bidirectional": true
+    },
+    {
+      "source": 1013,
+      "destination": 1014,
+      "weight": 1.297,
+      "bidirectional": true
+    },
+    {
+      "source": 1012,
+      "destination": 1015,
+      "weight": 0.873,
+      "bidirectional": true
+    },
+    {
+      "source": 1015,
+      "destination": 1023,
+      "weight": 1.808,
+      "bidirectional": true
+    },
+    {
+      "source": 1006,
+      "destination": 1020,
+      "weight": 3.007,
+      "bidirectional": true
+    },
+    {
+      "source": 1020,
+      "destination": 1021,
+      "weight": 1.978,
+      "bidirectional": true
+    },
+    {
+      "source": 1021,
+      "destination": 1022,
+      "weight": 1.311,
+      "bidirectional": true
+    },
+    {
+      "source": 1022,
+      "destination": 1023,
+      "weight": 0.592,
+      "bidirectional": true
+    },
+    {
+      "source": 1023,
+      "destination": 1024,
+      "weight": 1.579,
+      "bidirectional": true
+    },
+    {
+      "source": 1024,
+      "destination": 1025,
+      "weight": 1.269,
+      "bidirectional": true
+    },
+    {
+      "source": 1014,
+      "destination": 1024,
+      "weight": 2.192,
+      "bidirectional": true
+    },
+    {
+      "source": 1025,
+      "destination": 1030,
+      "weight": 1.162,
+      "bidirectional": true
+    },
+    {
+      "source": 1030,
+      "destination": 1031,
+      "weight": 1.085,
+      "bidirectional": true
+    },
+    {
+      "source": 1031,
+      "destination": 1032,
+      "weight": 1.265,
+      "bidirectional": true
+    },
+    {
+      "source": 1032,
+      "destination": 1033,
+      "weight": 1.269,
+      "bidirectional": true
+    },
+    {
+      "source": 1031,
+      "destination": 1034,
+      "weight": 0.723,
+      "bidirectional": true
+    },
+    {
+      "source": 1034,
+      "destination": 1045,
+      "weight": 2.25,
+      "bidirectional": true
+    },
+    {
+      "source": 1032,
+      "destination": 1045,
+      "weight": 1.572,
+      "bidirectional": true
+    },
+    {
+      "source": 1045,
+      "destination": 1040,
+      "weight": 1.614,
+      "bidirectional": true
+    },
+    {
+      "source": 1040,
+      "destination": 1041,
+      "weight": 1.057,
+      "bidirectional": true
+    },
+    {
+      "source": 1041,
+      "destination": 1042,
+      "weight": 1.406,
+      "bidirectional": true
+    },
+    {
+      "source": 1042,
+      "destination": 1043,
+      "weight": 1.546,
+      "bidirectional": true
+    },
+    {
+      "source": 1041,
+      "destination": 1044,
+      "weight": 1.579,
+      "bidirectional": true
+    },
+    {
+      "source": 1044,
+      "destination": 1045,
+      "weight": 1.664,
+      "bidirectional": true
+    },
+    {
+      "source": 1004,
+      "destination": 1050,
+      "weight": 0.557,
+      "bidirectional": true
+    },
+    {
+      "source": 1050,
+      "destination": 1051,
+      "weight": 2.365,
+      "bidirectional": true
+    },
+    {
+      "source": 1051,
+      "destination": 1052,
+      "weight": 2.17,
+      "bidirectional": true
+    },
+    {
+      "source": 1052,
+      "destination": 1053,
+      "weight": 2.314,
+      "bidirectional": true
+    },
+    {
+      "source": 1053,
+      "destination": 1054,
+      "weight": 2.876,
+      "bidirectional": true
+    },
+    {
+      "source": 1054,
+      "destination": 1055,
+      "weight": 1.968,
+      "bidirectional": true
+    },
+    {
+      "source": 1055,
+      "destination": 1056,
+      "weight": 2.028,
+      "bidirectional": true
+    },
+    {
+      "source": 1056,
+      "destination": 1032,
+      "weight": 1.777,
+      "bidirectional": true
+    },
+    {
+      "source": 1056,
+      "destination": 1040,
+      "weight": 2.691,
+      "bidirectional": true
+    },
+    {
+      "source": 1020,
+      "destination": 1060,
+      "weight": 1.269,
+      "bidirectional": true
+    },
+    {
+      "source": 1060,
+      "destination": 1061,
+      "weight": 1.819,
+      "bidirectional": true
+    },
+    {
+      "source": 1061,
+      "destination": 1062,
+      "weight": 2.848,
+      "bidirectional": true
+    },
+    {
+      "source": 1062,
+      "destination": 1063,
+      "weight": 1.466,
+      "bidirectional": true
+    },
+    {
+      "source": 1063,
+      "destination": 1064,
+      "weight": 2.082,
+      "bidirectional": true
+    },
+    {
+      "source": 1064,
+      "destination": 1065,
+      "weight": 1.628,
+      "bidirectional": true
+    },
+    {
+      "source": 1065,
+      "destination": 1066,
+      "weight": 1.628,
+      "bidirectional": true
+    },
+    {
+      "source": 1066,
+      "destination": 1067,
+      "weight": 1.546,
+      "bidirectional": true
+    },
+    {
+      "source": 1067,
+      "destination": 1040,
+      "weight": 1.916,
+      "bidirectional": true
+    },
+    {
+      "source": 2001,
+      "destination": 2002,
+      "weight": 0.798,
+      "bidirectional": true
+    },
+    {
+      "source": 2002,
+      "destination": 2003,
+      "weight": 1.042,
+      "bidirectional": true
+    },
+    {
+      "source": 2003,
+      "destination": 2004,
+      "weight": 1.288,
+      "bidirectional": true
+    },
+    {
+      "source": 2004,
+      "destination": 2005,
+      "weight": 1.648,
+      "bidirectional": true
+    },
+    {
+      "source": 2005,
+      "destination": 2006,
+      "weight": 1.321,
+      "bidirectional": true
+    },
+    {
+      "source": 2006,
+      "destination": 2007,
+      "weight": 1.693,
+      "bidirectional": true
+    },
+    {
+      "source": 2004,
+      "destination": 2008,
+      "weight": 1.712,
+      "bidirectional": true
+    },
+    {
+      "source": 2008,
+      "destination": 2009,
+      "weight": 2.213,
+      "bidirectional": true
+    },
+    {
+      "source": 2009,
+      "destination": 2007,
+      "weight": 1.924,
+      "bidirectional": true
+    },
+    {
+      "source": 3001,
+      "destination": 3002,
+      "weight": 1.121,
+      "bidirectional": true
+    },
+    {
+      "source": 3002,
+      "destination": 3003,
+      "weight": 0.863,
+      "bidirectional": true
+    },
+    {
+      "source": 3003,
+      "destination": 3004,
+      "weight": 1.603,
+      "bidirectional": true
+    },
+    {
+      "source": 3004,
+      "destination": 3005,
+      "weight": 1.181,
+      "bidirectional": true
+    },
+    {
+      "source": 3005,
+      "destination": 3006,
+      "weight": 1.248,
+      "bidirectional": true
+    },
+    {
+      "source": 3006,
+      "destination": 3007,
+      "weight": 0.875,
+      "bidirectional": true
+    },
+    {
+      "source": 3005,
+      "destination": 3008,
+      "weight": 0.629,
+      "bidirectional": true
+    },
+    {
+      "source": 3008,
+      "destination": 3007,
+      "weight": 1.764,
+      "bidirectional": true
+    },
+    {
+      "source": 4001,
+      "destination": 4002,
+      "weight": 1.659,
+      "bidirectional": true
+    },
+    {
+      "source": 4002,
+      "destination": 4003,
+      "weight": 1.479,
+      "bidirectional": true
+    },
+    {
+      "source": 4003,
+      "destination": 4004,
+      "weight": 1.9,
+      "bidirectional": true
+    },
+    {
+      "source": 4004,
+      "destination": 4005,
+      "weight": 1.738,
+      "bidirectional": true
+    },
+    {
+      "source": 4005,
+      "destination": 4006,
+      "weight": 1.26,
+      "bidirectional": true
+    },
+    {
+      "source": 4006,
+      "destination": 4007,
+      "weight": 1.366,
+      "bidirectional": true
+    },
+    {
+      "source": 4003,
+      "destination": 4008,
+      "weight": 2.545,
+      "bidirectional": true
+    },
+    {
+      "source": 4008,
+      "destination": 4005,
+      "weight": 2.133,
+      "bidirectional": true
+    }
+  ]
+}
